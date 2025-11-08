@@ -1,0 +1,23 @@
+/* frontend/src/components/BookItem.css */
+.book-item {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 10px;
+    transition: background-color 0.2s;
+}
+
+.book-item:hover {
+    background-color: #f0f0f0;
+}
+
+.book-item h3 {
+    margin: 0 0 5px 0;
+}
+
+.book-item p {
+    margin: 0;
+    font-style: italic;
+    color: #555;
+}
